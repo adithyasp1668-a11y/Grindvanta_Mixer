@@ -1,0 +1,36 @@
+ATOMQUEST 2026 ROUND 2 — PROGRESS REPORT DRAFT (1–2 PAGES)
+
+Team: [ENTER TEAM NAME] | College: [ENTER COLLEGE] | Track: [ENTER TRACK NUMBER/NAME] | Area of exploration: Mixer grinder noise reduction and ingredient temperature management
+Project: GrindVanta
+
+Problem and proposed approach
+Grinding can generate acoustic noise and can raise ingredient temperature through mechanical energy dissipation. GrindVanta explores two linked ideas: (1) noise measurement and a controlled-source active-noise-cancellation (ANC) proof of concept; and (2) repeatable ingredient-temperature measurement with a removable thermal-buffer concept. The proposed CAD is a concept study and does not yet establish performance.
+
+Progress completed
+- Created a SolidWorks-compatible STEP concept layout and individual STEP models for a stylised mixer reference envelope, acoustic shroud panels, open-top ring, vibration-isolator concepts, thermal-buffer carrier, temperature-probe holder, and separate bench ANC microphone/speaker fixtures.
+- Prepared a proposed measurement plan and blank data-recording sheets.
+- The reference envelope uses preliminary user measurements of approximately 120 mm base diameter and 190 mm height only. Other CAD dimensions are assumptions and must be verified.
+
+Components and sourcing status
+- Available: SolidWorks, ESP32 DevKit V1, DS18B20 waterproof probe, rigid ice pack.
+- Pending/confirm: [ENTER actual microphone, speaker/amplifier, wiring, breadboard, temperature-safe sample vessel and any additional components].
+- Do not state components as completed unless physically available and tested.
+
+Spend to date
+- Actual spend: ₹[ENTER] (receipts/records checked).
+- Abstract estimate: ₹[ENTER from original abstract].
+- Variance/reason: [ENTER; do not estimate without records].
+
+Changes since abstract / revised claim
+- Reference appliance used for familiarisation is a Pigeon InstaMix 500 W, which is not an Atomberg product. Any tests on it will not be presented as validation of the Atomberg Zenova 550 W BLDC concept.
+- If full appliance ANC is not achieved, the revised claim will be limited to a controlled-source bench demonstration and noise-measurement workflow.
+- Thermal-buffer concept remains experimental; cooling benefit will be claimed only if repeatable ingredient-temperature measurements support it.
+- Delay/sourcing risks: [ENTER actual status and reason].
+
+Safety/fail-safe status
+- No unverified components will be attached to a running mixer; ventilation will remain unobstructed; no mains wiring will be modified. The ANC setup will be tested separately from the appliance. Temperature probes/electronics will be kept away from moisture and moving blades. Safety status: [ENTER what has actually been checked].
+
+Next steps for Round 3
+1. Verify actual appliance/jar dimensions and update CAD assumptions. 2. Assemble and document the separate bench noise demo. 3. Run repeatable baseline-versus-buffer temperature tests with consistent sample mass, starting temperature and run time. 4. Record actual results with photos/video. 5. Refine CAD and produce a drawing/section view.
+
+IMPORTANT: Replace every bracketed field, include actual evidence, and remove any statement that does not reflect completed work. This draft is not submission-ready until verified.

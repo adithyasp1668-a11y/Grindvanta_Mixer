@@ -1,0 +1,12 @@
+SOLIDWORKS IMPORT GUIDE
+1. Extract this ZIP to a normal folder.
+2. Open SolidWorks > File > Open.
+3. Set file type to STEP (*.step; *.stp).
+4. Open CAD_STEP/GV_Concept_Layout_All_Components.step.
+5. Press F for Zoom to Fit. Rotate with middle mouse button; zoom with wheel.
+6. To inspect individual pieces, open CAD_STEP/Individual_Parts/*.step.
+7. To create native files: File > Save As > Part (*.sldprt) for an individual imported STEP. For the combined layout, this is still a neutral imported model, not a native constrained assembly.
+8. For a proper native assembly, create a new Assembly and insert each part separately, then add mates. Do not claim mates exist in this package.
+9. Before drawings/fabrication, update assumed dimensions from actual measurements.
+
+If model is tiny: press F. If STEP import options appear, accept defaults unless your SolidWorks version indicates a repair/import error.

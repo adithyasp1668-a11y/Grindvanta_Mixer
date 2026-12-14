@@ -1,0 +1,9 @@
+OFFICIAL ATOMQUEST ROUND 2 REQUIREMENTS — SUMMARY FROM PROVIDED PDF
+- Submit one video, maximum 90 seconds and 50 MB.
+- Video covers team details, problem/solution, prototype progress, core-function demo, done/pending status, and safety/fail-safe status where applicable.
+- Submit one PDF progress report, 1–2 pages.
+- Report covers team/college/track/area, problem/solution, completed modules and sourcing risks, actual spend vs abstract estimate, changes/revised target claims/delays, safety status, and Round 3 next steps.
+- Must remain in same track/area as abstract; hardware prototypes are prioritised, though no minimum setup is expected. Software-only prototype only if value is immense.
+- Mention changes from abstract. Upload directly to competition platform.
+- Filename: atomQUEST2026_[TeamName]_[CollegeName]_Track[No]_Video and corresponding _Report.
+- Deadline: 4 November 2026, 11:59 PM IST.

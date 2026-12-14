@@ -1,0 +1,13 @@
+ATOMQUEST ROUND 2 — 90-SECOND VIDEO SCRIPT / SHOT LIST
+
+0–8 s | Team intro | Show team members and project title card. Say: “We are [team] from [college], presenting GrindVanta.”
+8–22 s | Problem | Show mixer and jar. Explain the two exploration areas: grinding noise and ingredient temperature rise.
+22–40 s | CAD progress | Screen-record the SolidWorks STEP layout and show housing reference, acoustic shroud concepts and thermal-buffer carrier. Say clearly these are concept models with dimensions still being verified.
+40–60 s | Noise demo | Show separate bench speaker/microphone setup and actual measurement display or recording. Describe only the function actually demonstrated; do not claim full mixer ANC unless tested.
+60–75 s | Temperature demo | Show sample vessel, DS18B20 and actual logged readings for baseline and buffer conditions, if completed. Never show fabricated readings.
+75–84 s | Safety | State that no loose parts are attached to a running mixer, vents remain clear, and ANC bench tests are separate. Mention any pending checks honestly.
+84–90 s | Status/next steps | State what is done, pending, sourcing risks, and Round 3 plan.
+
+Use only shots that you actually have. If a physical demo is not ready, say it is pending rather than implying it works. Keep under 90 seconds and under 50 MB.
+Suggested filename: atomQUEST2026_[TeamName]_[CollegeName]_Track[No]_Video.mp4
+Report filename: atomQUEST2026_[TeamName]_[CollegeName]_Track[No]_Report.pdf

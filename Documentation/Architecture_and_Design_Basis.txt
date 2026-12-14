@@ -1,0 +1,23 @@
+GRINDVANTA — PROPOSED ROUND 2 ARCHITECTURE
+
+Identity and scope
+- Project: GrindVanta
+- Reference appliance for geometry familiarisation: Pigeon InstaMix 500 W (not an Atomberg product).
+- Original concept context: Atomberg Zenova 550 W BLDC mixer-grinder and 500 mL spice jar, as stated by the user. The Pigeon is a separate test/reference appliance; tests on it do not validate an Atomberg design.
+
+Recommended coherent architecture
+A. CAD product concept: stylised reference housing, open acoustic shroud panels with ventilation gaps, top acoustic ring concept, vibration-isolator pad concepts, and removable thermal-buffer carrier concept. All add-ons are conceptual and not approved for fitting to an operating appliance.
+B. Noise proof of concept: separate bench test using a known sound source/speaker, microphone, and ESP32/processing hardware if achievable. Demonstrate signal measurement or simple tone reduction in a controlled setup. Do not claim broadband ANC or mixer noise reduction from a single opposite-phase tone.
+C. Ingredient-temperature experiment: use a separate sample vessel and measure the ingredient temperature with a DS18B20 before/after a repeatable grinding interval, only if the probe can be used without contacting blades or being exposed to moisture. Compare no-buffer vs thermal-buffer conditions; no frozen pack in contact with food unless its material is food-safe and hygienic. Do not mount a probe inside an operating jar.
+
+What is modelled vs demonstrated
+- Modelled: reference envelope; shroud panels; top ring; thermal carrier; bench microphone stand and speaker enclosure; probe holder.
+- Potential physical demonstration: separate ANC bench test; stationary thermal-buffer/sample experiment; measurement logging.
+- Future development: custom real mixer housing, validated acoustic treatment, robust ANC algorithm and transducer placement, verified food-safe thermal interface, instrumented testing and simulation.
+
+Critical missing measurements
+- Actual housing profile at several heights; exact foot spacing; vent locations and dimensions; jar-support and jar-base dimensions; jar lock/removal envelope; actual 500 mL jar dimensions; thermal buffer dimensions/material; actual microphone/speaker specifications; noise baseline and ingredient baseline temperatures.
+
+Design constraints
+- Preserve all ventilation. No enclosure that traps motor heat. No mains wiring changes. No loose items on/near rotating blades. No electronics or open connections near liquids. Avoid any added part that can interfere with jar seating, locking, switch operation or stability.
+- A CAD render or simulation is not evidence of real-world performance. Label assumptions and measured results separately.
